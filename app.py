@@ -40,11 +40,11 @@ def homePage():
     return render_template("base.html")
 
 @app.route("/contact")
-def contactPage():
+def contact():
     return render_template("contact.html")
 
 @app.route("/about")
-def aboutPage():
+def about():
     return render_template("about.html")
 
 if __name__ == "__main__":
