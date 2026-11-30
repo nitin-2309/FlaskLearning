@@ -3,4 +3,17 @@
 {% block start %}
 <h2>This is our contact page </h2>
 <p>No skills!! No skills!! How will you pay bills!!</p>
+<form action="/about" method='POST'>
+    <div>
+        <label for="">Name : </label>
+        <input type="text" name="name"/>
+        <br>
+        <label for="">Email : </label>
+        <input type="email" name="email"/>
+
+        <button type="submit">Here to submit form</button>
+
+    </div>
+    <div>{{name}}</div>
+</form>
 {% endblock %}

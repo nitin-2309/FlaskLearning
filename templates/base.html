@@ -4,12 +4,17 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Home Page</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     </head>
     <header>
        {% include "components/navbar.html" %}
     </header>
     <body>
         {% block start %} {% endblock %}
+        <button class="btn btn-success">Click me!!</button>
+        <button type="button" class="btn-solid theme-warning">Warning</button>
     </body>
+    <script src="{{url_for('static',filename='css/style.css')}}"></script>
    {% include "components/footer.html" %}
 </html>

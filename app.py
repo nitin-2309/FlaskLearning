@@ -25,8 +25,15 @@ def add_device_page():
 @app.route("/add-device", methods=["POST"])
 def post_devices():
     device_name = request.form.get("device_name")
-
     return f"Device added: {device_name}"
+
+@app.route("/about",methods=["GET","POST"])
+def search():
+    if request.method == 'POST':
+        name = request.form.get("name")
+        return render_template("contact.html",name=name)
+   
+
 
 @app.route("/devices/<int:device_id>")
 def get_device(device_id):
